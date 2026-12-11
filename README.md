@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <strong>Python Backend Developer</strong>
+  <strong>Python Backend Developer — building APIs and data systems that work in production</strong>
   <br>
-  Python · FastAPI · PostgreSQL · Docker · AWS
+  Python · FastAPI · PostgreSQL · Docker · AWS · Data & AI
 </p>
 
 <p align="center">
@@ -32,6 +32,9 @@
   <br><br>
   Former <strong>Data & AI Engineering Intern at Compass UOL</strong>, with hands-on experience
   in AWS, data pipelines, RAG architectures and Generative AI applications.
+  <br><br>
+  Currently building real systems for clients in Python — financial management
+  and accounting data integration — from API and data layer to tests and delivery.
 </p>
 
 <br>
@@ -48,14 +51,20 @@
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=python,fastapi,postgres,mongodb,docker,aws,git,linux,nodejs,ts&theme=dark"
-    alt="Python, FastAPI, PostgreSQL, MongoDB, Docker, AWS, Git, Linux, Node.js and TypeScript"
+    src="https://skillicons.dev/icons?i=python,fastapi,postgres,mongodb,docker,aws,git,linux&theme=dark"
+    alt="Python, FastAPI, PostgreSQL, MongoDB, Docker, AWS, Git and Linux"
   />
 </p>
 
 <p align="center">
   <sub>
     REST APIs · SQL · NoSQL · Docker · Cloud
+  </sub>
+</p>
+
+<p align="center">
+  <sub>
+    Also: TypeScript · Node.js · Java (Spring Boot)
   </sub>
 </p>
 
@@ -92,6 +101,16 @@
 <tr>
 <td width="50%" valign="top">
 
+### 💰 [Finance Flow](https://github.com/NatanMaia-ops/finance-flow)
+
+Rural financial management system, in use by a client — modular architecture, financial audit, local operation, tests and CI.
+
+`Python` `Flet` `SQLite` `FastAPI`
+
+</td>
+
+<td width="50%" valign="top">
+
 ### 💳 [Expense API](https://github.com/NatanMaia-ops/expense_api)
 
 REST API for personal finance management with filtering, persistence and financial summaries.
@@ -99,40 +118,36 @@ REST API for personal finance management with filtering, persistence and financi
 `Python` `FastAPI` `MongoDB` `Docker`
 
 </td>
-
-<td width="50%" valign="top">
-
-### 🤖 [Concierge ConectaTel](https://github.com/cleidyanne-castro/concierge-conectatel)
-
-RAG-based application integrating backend services, data pipelines and AWS infrastructure.
-
-`Python` `AWS` `Bedrock` `Databricks`
-
-</td>
 </tr>
 
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [Clinical RAG Assistant](https://github.com/cleidyanne-castro/clinical-rag-assistant)
+### 🔗 [Integração BD Domínio](https://github.com/NatanMaia-ops/integracao-bd-dominio)
 
-RAG system with semantic retrieval, vector search, source traceability and automated evaluation.
+Integration with the Domínio accounting system for extraction and treatment of accounting data, report automation and analytical features.
 
-`Python` `ChromaDB` `Ollama` `Streamlit`
+`Python` `FastAPI` `SQLite`
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🎓 [Arxio](https://github.com/NatanMaia-ops/Arxio-)
+### 🤖 [Concierge ConectaTel](https://github.com/cleidyanne-castro/concierge-conectatel)
 
-Backend for an academic platform with authentication and relational persistence.
+Squad RAG project from my former internship at Compass UOL — GenAI assistant integrating backend services, data pipelines and AWS infrastructure.
 
-`TypeScript` `Node.js` `PostgreSQL` `JWT`
+`Python` `AWS` `Bedrock` `Databricks`
 
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <sub>
+    Also: <a href="https://github.com/NatanMaia-ops/Arxio-">Arxio</a> — backend for an academic platform, team MVP in TypeScript, Node.js and PostgreSQL.
+  </sub>
+</p>
 
 <br>
 
@@ -155,5 +170,5 @@ Backend for an academic platform with authentication and relational persistence.
 <br>
 
 <p align="center">
-  <strong>Open to Junior Python Backend Developer opportunities.</strong>
+  <strong>Open to Junior Python Backend and Data & AI opportunities.</strong>
 </p>
