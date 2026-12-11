@@ -46,26 +46,46 @@
 <h3 align="center">Stack</h3>
 
 <p align="center">
-  <strong>Backend & Cloud</strong>
+  <strong>Core — Backend Python</strong>
 </p>
 
 <p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=python,fastapi,postgres,mongodb,docker,aws,git,linux&theme=dark"
-    alt="Python, FastAPI, PostgreSQL, MongoDB, Docker, AWS, Git and Linux"
-  />
+  <img src="https://skillicons.dev/icons?i=python,fastapi&theme=dark" alt="Python and FastAPI" />
+  <img src="https://img.shields.io/badge/Pydantic-111827?style=flat-square" alt="Pydantic" />
 </p>
 
 <p align="center">
-  <sub>
-    REST APIs · SQL · NoSQL · Docker · Cloud
-  </sub>
+  <sub>REST APIs · Validation · Clean architecture</sub>
+</p>
+
+<br>
+
+<p align="center">
+  <strong>Data</strong>
 </p>
 
 <p align="center">
-  <sub>
-    Also: TypeScript · Node.js · Java (Spring Boot)
-  </sub>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite&theme=dark" alt="PostgreSQL, MongoDB and SQLite" />
+</p>
+
+<p align="center">
+  <sub>SQL · NoSQL · Modeling · Migrations</sub>
+</p>
+
+<br>
+
+<p align="center">
+  <strong>Cloud & Quality</strong>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,linux&theme=dark" alt="AWS, Docker, Git and Linux" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Pytest-111827?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
+</p>
+
+<p align="center">
+  <sub>CI · Tests · Containers · Cloud</sub>
 </p>
 
 <br>
@@ -80,13 +100,16 @@
   <img src="https://img.shields.io/badge/RAG-111827?style=flat-square" alt="RAG" />
   <img src="https://img.shields.io/badge/ChromaDB-111827?style=flat-square" alt="ChromaDB" />
   <img src="https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Streamlit-111827?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
 </p>
 
 <p align="center">
-  <sub>
-    RAG · Embeddings · Vector Search · Data Pipelines · LLM Applications
-  </sub>
+  <sub>RAG · Embeddings · Vector Search · Data Pipelines · LLM Applications</sub>
+</p>
+
+<br>
+
+<p align="center">
+  <sub>Also: TypeScript · Node.js · Java (Spring Boot) · Flet</sub>
 </p>
 
 <br>
